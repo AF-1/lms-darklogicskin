@@ -1,8 +1,8 @@
 DARKLOGIC_SKIN
-	EN	Dark Logic
+	EN	Dark Logic Skin
 
 PLUGIN_DARKLOGICSKIN
-	EN	Dark Logic
+	EN	Dark Logic Skin
 
 PLUGIN_DARKLOGICSKIN_DESC
 	EN	Dark-themed version of the LMS Logic Teal skin.
