@@ -1,6 +1,6 @@
 Dark Logic Skin
 ====
-![Min. LMS Version](https://raw.githubusercontent.com/AF-1/sobras/main/badges/DarkLogicSkin/min-lms.svg)<br>
+<picture><img src="https://raw.githubusercontent.com/AF-1/sobras/main/badges/DarkLogicSkin/min-lms.svg" alt="Min. LMS Version"></picture><br>
 
 <img src="screenshots/dls_icon.png" align="right" width="80px">Based on the LMS *Logic Teal* skin, but some UI elements have darker colors.<br><br>
 
